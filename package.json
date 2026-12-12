@@ -12,7 +12,9 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/preact": "^6.1.7",
     "@astrojs/rss": "^4.0.19",
-    "astro": "^7.1.6"
+    "astro": "^7.1.6",
+    "preact": "^11.3.0"
   }
 }
